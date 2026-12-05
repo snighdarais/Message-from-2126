@@ -1,0 +1,6 @@
+{
+  "name": "A Message From 2126",
+  "description": "An interactive 3D journey 100 years into the future — exploring Earth in 2126, human life, Mars settlements, environmental futures, and transmissions across time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
